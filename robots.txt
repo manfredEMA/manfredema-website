@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://manfredema.github.io/manfredema-website/sitemap.xml
